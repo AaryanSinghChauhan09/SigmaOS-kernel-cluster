@@ -1,6 +1,6 @@
 ---
 name: sigmaos-kernel-cluster-maintenance
-description: Maintain SigmaOS-kernel-cluster (sigmaos): Distributed node registry and cluster management for SigmaOS.
+description: "Maintain SigmaOS-kernel-cluster (sigmaos): Distributed node registry and cluster management for SigmaOS."
 ---
 
 # SigmaOS-kernel-cluster Maintenance & Parity Skill
