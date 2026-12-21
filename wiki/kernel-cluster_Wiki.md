@@ -1,6 +1,6 @@
 # SigmaOS-kernel-cluster Component Wiki
 
-Distributed node registry and cluster management for SigmaOS.
+Distributed node registry and cluster management for SigmaOS
 
 ## Overview
 
