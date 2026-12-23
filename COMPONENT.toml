@@ -8,6 +8,7 @@ kind = "kernel"
 version = "0.1.0"
 format = "sigmaos-cluster"
 id = "sigmaos-kernel-cluster"
+language = "shell"
 license = "GPL-3.0-or-later"
 description = "Distributed node registry and cluster management for SigmaOS."
 
