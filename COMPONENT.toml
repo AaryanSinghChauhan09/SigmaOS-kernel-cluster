@@ -3,7 +3,7 @@
 # ---
 
 [component]
-name = "sigmaos-kernel-cluster"
+name = "SigmaOS-kernel-cluster"
 kind = "kernel"
 version = "0.1.0"
 format = "sigmaos-cluster"
